@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RATAMA Innovators | Smart Tech & Networking Solutions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {margin:0;font-family:Segoe UI,Arial,sans-serif;background:#0f172a;color:#e5e7eb;line-height:1.6}
+header{padding:70px 20px;text-align:center;background:linear-gradient(135deg,#020617,#1e293b)}
+header h1{font-size:3rem;color:#38bdf8}
+header p{max-width:750px;margin:auto;font-size:1.2rem;color:#cbd5f5}
+section{padding:60px 20px;max-width:1100px;margin:auto}
+h2{color:#38bdf8;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#020617;padding:25px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.card h3{color:#7dd3fc}
+.cta{text-align:center;background:#020617;padding:60px 20px}
+.cta a{display:inline-block;padding:15px 40px;background:#38bdf8;color:#020617;font-weight:bold;text-decoration:none;border-radius:30px}
+footer{text-align:center;padding:20px;background:#020617;color:#94a3b8}
+.whatsapp{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:#fff;
+padding:14px 18px;border-radius:50px;
+font-weight:bold;text-decoration:none;
+box-shadow:0 10px 20px rgba(0,0,0,.5)
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>RATAMA INNOVATORS</h1>
+  <p>
+    Delivering Powerful ICT, Networking & Starlink Solutions  
+    with Precision, Integrity, and Professional Excellence.
+  </p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    RATAMA Innovators is a technology-driven company offering end-to-end ICT solutions,
+    networking infrastructure, preventive maintenance, and Starlink installations.
+    We exist to keep businesses connected, secure, and future-ready.
+  </p>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card"><h3>Computers & Accessories</h3><p>Laptops, desktops, peripherals, routers, switches, and genuine accessories.</p></div>
+    <div class="card"><h3>Networking Solutions</h3><p>LAN/WAN setup, Wi-Fi deployment, structured cabling, and network optimization.</p></div>
+    <div class="card"><h3>Preventive Maintenance</h3><p>Routine system servicing to prevent downtime and costly failures.</p></div>
+    <div class="card"><h3>Starlink Installation</h3><p>Consultation, mounting, configuration, and support for Starlink internet.</p></div>
+    <div class="card"><h3>ICT Consultancy</h3><p>Technology planning, upgrades, security advice, and system audits.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Starlink Services</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Residential Installation</h3>
+      <p>Site survey, mounting, configuration & testing.</p>
+    </div>
+    <div class="card">
+      <h3>Business Setup</h3>
+      <p>High-performance installation for offices, schools & institutions.</p>
+    </div>
+    <div class="card">
+      <h3>Support & Optimization</h3>
+      <p>Speed tuning, coverage improvement & troubleshooting.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Clients We Have Served</h2>
+  <div class="grid">
+    <div class="card">✔ SMEs & Retail Businesses</div>
+    <div class="card">✔ Home Offices & Residences</div>
+    <div class="card">✔ Schools & Training Institutions</div>
+    <div class="card">✔ Startups & Entrepreneurs</div>
+    <div class="card">✔ Internet & Digital Service Users</div>
+  </div>
+</section>
+
+<section>
+  <h2>Client Testimonials</h2>
+  <div class="grid">
+    <div class="card"><p>“Reliable networking setup and excellent support.”</p></div>
+    <div class="card"><p>“Professional Starlink installation — fast and clean work.”</p></div>
+    <div class="card"><p>“Our systems now run smoothly thanks to their maintenance.”</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Payments</h2>
+  <p>
+    We accept payments via <strong>M-PESA</strong> and other agreed methods.  
+    Official payment details are shared upon service confirmation.
+  </p>
+</section>
+
+<section class="cta">
+  <h2>Let’s Power Your Technology</h2>
+  <p>Call or WhatsApp us today for fast, professional service.</p>
+  <a href="https://wa.me/254700000000">Chat on WhatsApp</a>
+</section>
+
+<a class="whatsapp" href="https://wa.me/254700000000">WhatsApp Us</a>
+
+<footer>
+  © RATAMA Innovators — Smart Technology. Trusted Delivery.
+</footer>
+
+</body>
+</html>
